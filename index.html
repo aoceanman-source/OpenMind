@@ -4,11 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="OpenMind Studio 為台灣中小企業串起短影音、形象官網、LINE 官方帳號與流程自動化。">
+  <meta name="theme-color" content="#050814">
   <title>OpenMind Studio｜讓品牌的下一步，有路可走</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500&family=Funnel+Sans:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500&family=Funnel+Sans:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body data-tone="night">
+  <div class="glow" data-glow aria-hidden="true"></div>
+
   <header class="site-header" data-header>
     <div class="nav-pill">
       <a class="wordmark" href="#top" aria-label="OpenMind Studio 首頁">OpenMind</a>
@@ -20,49 +24,204 @@
   </header>
 
   <main id="top">
-    <section class="hero container"><canvas class="light" data-light aria-hidden="true"></canvas>
-      <div class="hero-grid">
-        <div>
-          <h1>讓品牌的下一步，<br>有路可走。</h1>
+    <!-- 夜：一條通往光的路 -->
+    <section class="hero" data-tone="night">
+      <canvas class="hero-canvas" data-road aria-hidden="true"></canvas>
+      <div class="wrap hero-inner">
+        <h1 class="hero-title"><span class="line"><span>讓品牌的下一步，</span></span><span class="line"><span class="lit">有路可走。</span></span></h1>
+        <div class="hero-foot">
           <p class="hero-lede">不是再做一個看起來很忙的工具，而是把被看見、被理解、被聯絡，接成一條能運作的路徑。</p>
-          <div class="hero-actions"><a class="btn btn--primary" href="#work">看作品與做法</a><a class="link" href="https://line.me/ti/p/HCj5miljFF" target="_blank" rel="noopener">用 LINE 說說你的需求</a></div>
+          <div class="hero-actions">
+            <a class="btn btn--light" href="#services" data-magnet>沿著這條路往下走</a>
+            <a class="text-link" href="https://line.me/ti/p/HCj5miljFF" target="_blank" rel="noopener">用 LINE 說說你的需求</a>
+          </div>
         </div>
-        <div class="hero-light"><ol class="ruled index-list clear" aria-label="OpenMind 服務路徑示意圖">
-          <li><span class="figure">01</span><strong>被看見</strong><span>短影音</span></li>
-          <li><span class="figure">02</span><strong>被理解</strong><span>形象官網</span></li>
-          <li><span class="figure">03</span><strong>被聯絡</strong><span>LINE 官方帳號</span></li>
-          <li><span class="figure">04</span><strong>持續運作</strong><span>流程自動化</span></li>
-        </ol></div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span></div>
+    </section>
+
+    <section class="manifest wrap" data-tone="night" aria-label="品牌服務路徑">
+      <p class="manifest-text" data-lightup>曝光不是終點。真正重要的是，下一步有人接得住。</p>
+    </section>
+
+    <!-- 路：四個站 -->
+    <section class="journey" id="services">
+      <div class="assemble" data-tone="night" data-assemble>
+        <div class="assemble-stick wrap">
+          <h2 class="section-title">把各自零散的工作，<br>接成一套對客人有用的體驗。</h2>
+          <ol class="pieces" aria-label="四個服務接成一條路">
+            <li class="piece" style="--sx:-150px;--sy:150px;--sr:-13deg"><span>01</span><b>被看見</b><em>短影音</em></li>
+            <li class="piece" style="--sx:90px;--sy:120px;--sr:9deg"><span>02</span><b>被理解</b><em>形象官網</em></li>
+            <li class="piece" style="--sx:-60px;--sy:210px;--sr:16deg"><span>03</span><b>被聯絡</b><em>LINE 官方帳號</em></li>
+            <li class="piece" style="--sx:170px;--sy:40px;--sr:-10deg"><span>04</span><b>持續運作</b><em>流程自動化</em></li>
+          </ol>
+          <p class="assemble-note"><span>零散的時候，每一塊都在各做各的。</span><span>接起來，客人才知道下一步往哪走。</span></p>
+        </div>
+      </div>
+
+      <div class="journey-track" data-track>
+        <div class="road" aria-hidden="true">
+          <svg class="road-base" preserveAspectRatio="none" viewBox="0 0 100 1000"><path data-road-path vector-effect="non-scaling-stroke"/></svg>
+          <div class="road-lit" data-road-lit><svg preserveAspectRatio="none" viewBox="0 0 100 1000"><path class="halo-2" data-road-path vector-effect="non-scaling-stroke"/><path class="halo-1" data-road-path vector-effect="non-scaling-stroke"/><path data-road-path vector-effect="non-scaling-stroke"/></svg></div>
+          <span class="road-head" data-road-head></span>
+        </div>
+
+        <article class="chapter wrap" data-tone="night" data-chapter>
+          <div class="chapter-text">
+            <p class="chapter-no">01</p>
+            <p class="chapter-stage">被看見</p>
+            <h3>短影音剪輯</h3>
+            <p class="chapter-desc">以客戶提供或授權素材，整理成能在前幾秒說清楚重點的直式短片。</p>
+            <a class="text-link" href="work/short-video.html" aria-label="查看短影音剪輯案例">查看案例</a>
+          </div>
+          <div class="chapter-demo">
+            <figure class="demo demo-reel" data-demo>
+              <div class="phone">
+                <div class="reel">
+                  <div class="reel-bars"><i></i><i></i><i></i></div>
+                  <div class="reel-scene reel-a"><p><b>前 3 秒</b><b>先說重點</b></p></div>
+                  <div class="reel-scene reel-b"><p><b>一個畫面</b><b>只講一件事</b></p></div>
+                  <div class="reel-scene reel-c"><p><b>結尾留下</b><b>下一步</b></p><span class="reel-cta">加 LINE 詢問</span></div>
+                </div>
+              </div>
+              <figcaption>示意：直式短片的節奏編排</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="chapter chapter--flip wrap" data-tone="night" data-chapter>
+          <div class="chapter-text">
+            <p class="chapter-no">02</p>
+            <p class="chapter-stage">被理解</p>
+            <h3>中小企業形象官網</h3>
+            <p class="chapter-desc">用清楚的訊息、案例與行動入口，把第一次認識，變成值得詢問。</p>
+            <a class="text-link" href="work/website.html" aria-label="查看中小企業形象官網案例">查看案例</a>
+          </div>
+          <div class="chapter-demo">
+            <figure class="demo demo-site" data-demo data-steps="520">
+              <div class="panel site">
+                <div class="site-bar" data-step><i></i><span>你的品牌</span><em>服務</em><em>案例</em><em>聯絡</em></div>
+                <div class="site-hero">
+                  <div>
+                    <p class="site-h" data-step>第一次認識，<br>就知道你做什麼。</p>
+                    <p class="site-p" data-step>一句話說清楚你為誰解決什麼問題。</p>
+                    <span class="site-cta" data-step>預約諮詢</span>
+                  </div>
+                  <div class="site-img" data-step></div>
+                </div>
+                <div class="site-cards"><span data-step>服務</span><span data-step>案例</span><span data-step>流程</span></div>
+                <i class="site-cursor" data-step></i>
+              </div>
+              <figcaption>示意：訊息、案例與行動入口的順序</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="chapter wrap" data-tone="violet" data-chapter>
+          <div class="chapter-text">
+            <p class="chapter-no">03</p>
+            <p class="chapter-stage">被聯絡</p>
+            <h3>LINE 官方帳號建置</h3>
+            <p class="chapter-desc">把預約、目錄、活動與常見問題整理成客人看得懂、店家接得住的入口。</p>
+            <a class="text-link" href="work/line-oa.html" aria-label="查看 LINE 官方帳號案例">查看案例</a>
+          </div>
+          <div class="chapter-demo">
+            <figure class="demo demo-chat" data-demo data-steps="1100">
+              <div class="phone">
+                <div class="chat">
+                  <div class="chat-top"><i></i>日常花室</div>
+                  <div class="chat-body">
+                    <p class="bubble" data-step>你好，想預約花禮嗎？</p>
+                    <p class="bubble bubble--me" data-step>週六下午還有時段嗎？</p>
+                    <p class="bubble" data-step>有的，從下方選單就能預約。</p>
+                  </div>
+                  <div class="chat-menu" data-step><span>預約諮詢</span><span>花禮目錄</span><span>課程活動</span><span>常見問題</span></div>
+                </div>
+              </div>
+              <figcaption>示意：花藝工作室的官方帳號入口</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="chapter chapter--flip wrap" data-tone="violet" data-chapter>
+          <div class="chapter-text">
+            <p class="chapter-no">04</p>
+            <p class="chapter-stage">持續運作</p>
+            <h3>流程自動化</h3>
+            <p class="chapter-desc">當詢問、請款或資料整理開始反覆發生，再把可定義的步驟交給系統。</p>
+            <p class="chapter-note">既有服務的升級項</p>
+            <a class="text-link" href="work/automation.html" aria-label="查看流程自動化案例">查看案例</a>
+          </div>
+          <div class="chapter-demo">
+            <figure class="demo demo-flow" data-demo data-steps="800">
+              <ol class="panel flow">
+                <li data-step><i></i><span>收到詢問</span><em>自動</em></li>
+                <li data-step><i></i><span>建立資料</span><em>自動</em></li>
+                <li data-step><i></i><span>產生請款單</span><em>自動</em></li>
+                <li data-step><i></i><span>通知客戶</span><em>自動</em></li>
+                <li data-step><i></i><span>回報收款</span><em>完成</em></li>
+              </ol>
+              <figcaption>示意：可定義的步驟一站接一站</figcaption>
+            </figure>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="route band" aria-label="品牌服務路徑"><div class="container route-grid"><p>曝光不是終點。<br>真正重要的是下一步有人接得住。</p><ol class="ruled"><li><span class="figure">01</span><span>短影音帶來曝光</span></li><li><span class="figure">02</span><span>官網建立信任</span></li><li><span class="figure">03</span><span>LINE 接住詢問</span></li><li><span class="figure">04</span><span>自動化處理後續</span></li></ol></div></section>
+    <div class="marquee" data-tone="violet" aria-hidden="true">
+      <div class="marquee-row"><span>被看見</span><span>被理解</span><span>被聯絡</span><span>持續運作</span><span>被看見</span><span>被理解</span><span>被聯絡</span><span>持續運作</span></div>
+    </div>
 
-    <section class="section container" id="services">
-      <div class="section-heading"><h2>把各自零散的工作，<br>接成一套對客人有用的體驗。</h2></div>
-      <div class="ruled service-list">
-        <article class="service-item"><div><h3>中小企業形象官網</h3><p>用清楚的訊息、案例與行動入口，把第一次認識，變成值得詢問。</p></div><a href="work/website.html" aria-label="查看中小企業形象官網案例">查看案例</a></article>
-        <article class="service-item"><div><h3>LINE 官方帳號建置</h3><p>把預約、目錄、活動與常見問題整理成客人看得懂、店家接得住的入口。</p></div><a href="work/line-oa.html" aria-label="查看 LINE 官方帳號案例">查看案例</a></article>
-        <article class="service-item"><div><h3>短影音剪輯</h3><p>以客戶提供或授權素材，整理成能在前幾秒說清楚重點的直式短片。</p></div><a href="work/short-video.html" aria-label="查看短影音剪輯案例">查看案例</a></article>
-        <article class="service-item service-item-upgrade"><div><h3>流程自動化</h3><p>當詢問、請款或資料整理開始反覆發生，再把可定義的步驟交給系統。</p><p class="item-label">既有服務的升級項</p></div><a href="work/automation.html" aria-label="查看流程自動化案例">查看案例</a></article>
+    <section class="pitch wrap" data-tone="violet">
+      <p class="pitch-kicker" data-reveal>順帶一提</p>
+      <h2 class="pitch-title" data-reveal>你剛剛一路滑下來的這個網站，<br><span class="lit">就是我們做的。</span></h2>
+      <p class="pitch-desc" data-reveal>你的客人，也值得被這樣一步一步帶著走。會動、好讀、開得快，手機上一樣順。</p>
+      <div data-reveal><a class="btn btn--light" href="https://line.me/ti/p/HCj5miljFF" target="_blank" rel="noopener" data-magnet>我也想要這樣的網站</a></div>
+    </section>
+
+    <!-- 晨：作品 -->
+    <section class="work" id="work" data-tone="dawn">
+      <div class="wrap">
+        <h2 class="section-title" data-reveal>不只展示畫面，<br>也說清楚它為誰解決什麼。</h2>
+        <div class="case-grid">
+          <a class="case-card" href="work/website.html" data-spot data-reveal><div class="case-meta"><span class="tag tag--in">自有實作</span><span class="case-kind">網站</span></div><span class="case-no">01</span><h3>從價值主張到行動入口的產品網站</h3><p>大會人心｜會計請款產品的網站規劃與實作。</p><span class="case-go" aria-hidden="true"></span></a>
+          <a class="case-card" href="work/line-oa.html" data-spot data-reveal><div class="case-meta"><span class="tag">概念示範</span><span class="case-kind">LINE 官方帳號</span></div><span class="case-no">02</span><h3>把小店服務整理成一個能自助瀏覽的入口</h3><p>花藝工作室 LINE 官方帳號提案。</p><span class="case-go" aria-hidden="true"></span></a>
+          <a class="case-card" href="work/short-video.html" data-spot data-reveal><div class="case-meta"><span class="tag">成片待交付</span><span class="case-kind">短影音</span></div><span class="case-no">03</span><h3>三種服務業常用的短影音剪輯方向</h3><p>促購、作品介紹、活動紀錄精華。</p><span class="case-go" aria-hidden="true"></span></a>
+          <a class="case-card" href="work/automation.html" data-spot data-reveal><div class="case-meta"><span class="tag tag--in">自有實作</span><span class="case-kind">自動化</span></div><span class="case-no">04</span><h3>讓請款與收款資訊，沿著可檢查的流程往下走</h3><p>請款、通知與回報資料的流程自動化示範。</p><span class="case-go" aria-hidden="true"></span></a>
+        </div>
       </div>
     </section>
 
-    <section class="section band" id="work"><div class="container">
-      <div class="section-heading"><h2>不只展示畫面，<br>也說清楚它為誰解決什麼。</h2></div>
-      <div class="case-grid">
-        <a class="case-card well" href="work/website.html"><div class="case-meta"><span class="tag tag--in">自有實作</span><span>01 網站</span></div><h3>從價值主張到行動入口的產品網站</h3><p>大會人心｜會計請款產品的網站規劃與實作。</p></a>
-        <a class="case-card well" href="work/line-oa.html"><div class="case-meta"><span class="tag tag--out">概念示範</span><span>02 LINE 官方帳號</span></div><h3>把小店服務整理成一個能自助瀏覽的入口</h3><p>花藝工作室 LINE 官方帳號提案。</p></a>
-        <a class="case-card well" href="work/short-video.html"><div class="case-meta"><span class="tag tag--out">成片待交付</span><span>03 短影音</span></div><h3>三種服務業常用的短影音剪輯方向</h3><p>促購、作品介紹、活動紀錄精華。</p></a>
-        <a class="case-card well" href="work/automation.html"><div class="case-meta"><span class="tag tag--in">自有實作</span><span>04 自動化</span></div><h3>讓請款與收款資訊，沿著可檢查的流程往下走</h3><p>請款、通知與回報資料的流程自動化示範。</p></a>
+    <section class="approach" id="approach" data-tone="dawn">
+      <div class="wrap">
+        <h2 class="section-title" data-reveal>先把問題講清楚，<br>再決定要不要做得複雜。</h2>
+        <ol class="steps">
+          <li data-reveal><span class="step-no">01</span><h3>釐清</h3><p>先看你現在的客人從哪裡來、卡在哪裡，不急著挑工具。</p></li>
+          <li data-reveal><span class="step-no">02</span><h3>編排</h3><p>定義訪客看見的順序、需要的素材，以及誰負責接續每一步。</p></li>
+          <li data-reveal><span class="step-no">03</span><h3>落地</h3><p>把真正需要的頁面、帳號設定、剪輯或流程做出來，留下可持續使用的結構。</p></li>
+        </ol>
       </div>
-    </div></section>
+    </section>
 
-    <section class="section container" id="approach"><div class="approach-grid"><h2>先把問題講清楚，<br>再決定要不要做得複雜。</h2><ol class="ruled approach-steps"><li><span class="figure">01</span><div><h3>釐清</h3><p>先看你現在的客人從哪裡來、卡在哪裡，不急著挑工具。</p></div></li><li><span class="figure">02</span><div><h3>編排</h3><p>定義訪客看見的順序、需要的素材，以及誰負責接續每一步。</p></div></li><li><span class="figure">03</span><div><h3>落地</h3><p>把真正需要的頁面、帳號設定、剪輯或流程做出來，留下可持續使用的結構。</p></div></li></ol></div></section>
-
-    <section class="contact band-ink" id="contact"><div class="container contact-grid"><h2>你的下一個客人，<br>現在會先看到什麼？</h2><div class="contact-actions"><a class="btn btn--paper" href="https://line.me/ti/p/HCj5miljFF" target="_blank" rel="noopener">用 LINE 聊聊</a><a class="link" href="mailto:aoceanman@gmail.com">aoceanman@gmail.com</a><a class="link" href="https://www.tasker.com.tw/workroom/openmaind-studio" target="_blank" rel="noopener">Tasker 工作室頁面</a></div></div></section>
+    <!-- 日出：聯絡 -->
+    <section class="contact" id="contact" data-tone="day" data-sunrise>
+      <div class="sun" aria-hidden="true"></div>
+      <div class="wrap contact-inner">
+        <h2 class="contact-title" data-reveal>你的下一個客人，<br>現在會先看到什麼？</h2>
+        <p class="contact-note" data-reveal>先聊聊就好，不用先準備好什麼。</p>
+        <div class="contact-actions" data-reveal>
+          <a class="btn btn--ink" href="https://line.me/ti/p/HCj5miljFF" target="_blank" rel="noopener" data-magnet>用 LINE 聊聊</a>
+          <a class="text-link" href="mailto:aoceanman@gmail.com">aoceanman@gmail.com</a>
+          <a class="text-link" href="https://www.tasker.com.tw/workroom/openmaind-studio" target="_blank" rel="noopener">Tasker 工作室頁面</a>
+        </div>
+      </div>
+      <footer class="site-footer wrap"><span>© 2026 OpenMind Studio</span><span>Small business, thoughtfully built.</span></footer>
+    </section>
   </main>
-  <footer class="site-footer container"><span>© 2026 OpenMind Studio</span><span>Small business, thoughtfully built.</span></footer>
+
+  <a class="fab" href="https://line.me/ti/p/HCj5miljFF" target="_blank" rel="noopener" data-fab>用 LINE 聊聊</a>
+
   <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

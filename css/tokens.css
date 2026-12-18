@@ -9,17 +9,17 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1200px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(98.2% 0.006 95); --color-paper-2: oklch(96.4% 0.006 95); --color-paper-3: oklch(93.6% 0.008 95);
-  --color-ink: oklch(23% 0.035 245); --color-ink-2: oklch(36% 0.035 245); --color-muted: oklch(50% 0.025 240);
-  --color-rule: oklch(89.5% 0.008 230); --color-rule-2: oklch(93.5% 0.006 230);
-  --color-accent: oklch(50% 0.12 234); --color-accent-hi: oklch(44% 0.12 236); --color-accent-ink: oklch(99% 0.003 95); --color-accent-soft: oklch(94% 0.025 220); --color-accent-soft-ink: oklch(30% 0.08 236); --color-focus: oklch(56% 0.14 234);
-  --color-shade: oklch(86% 0.05 212); --color-shade-2: oklch(74% 0.07 220); --color-light: oklch(99.7% 0.004 95);
+  --color-paper: #fbf3e6; --color-paper-2: #f6e4cf; --color-paper-3: #efd6bb;
+  --color-ink: #1b1430; --color-ink-2: #3a3150; --color-muted: #5d5468;
+  --color-rule: rgba(27, 20, 48, 0.16); --color-rule-2: rgba(27, 20, 48, 0.09);
+  --color-accent: #1b1430; --color-accent-hi: #3a2a66; --color-accent-ink: #fdf3e1; --color-accent-soft: #ffd9a0; --color-accent-soft-ink: #1b1430; --color-focus: #c2571a;
+  --color-shade: #ffb65c; --color-shade-2: #ff8a5f; --color-light: #fffaf2;
   --color-slot: oklch(86% 0.05 212);
   --edge-light: inset 0 1px 0 oklch(100% 0 0 / 0.9), inset 0 0 0 1px oklch(100% 0 0 / 0.55);
-  --shadow-card: 18px 28px 48px -26px oklch(52% 0.09 220 / 0.38), 2px 3px 6px -2px oklch(40% 0.05 230 / 0.12);
-  --shadow-cast: 28px 40px 70px -30px oklch(60% 0.11 212 / 0.45);
-  --font-display: "Funnel Display", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif; --font-body: "Funnel Sans", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: 0 30px 60px -34px rgba(27, 20, 48, 0.45);
+  --shadow-cast: 0 44px 80px -34px rgba(27, 20, 48, 0.6);
+  --font-display: "Noto Serif TC", "Songti TC", serif; --font-body: "Funnel Sans", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
   --radius-card: 22px; --radius-inner: 12px; --radius-pill: 999px; --rule-hair: 1px;
-  --tracking-display: -0.02em; --display-weight: 500;
+  --tracking-display: -0.02em; --display-weight: 900;
 }
