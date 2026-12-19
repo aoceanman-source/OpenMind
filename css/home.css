@@ -331,6 +331,15 @@ main { position: relative; z-index: 1; }
   .case-card h3, .case-card p { padding-right: 56px; }
   .scroll-hint { left: auto; right: var(--gut); }
   .glow { display: none; }
+  /* 手機：選單不透出後面的字、標題不留單字尾行、連結好按 */
+  .site-nav { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.6); }
+  h1, h2, .section-title { text-wrap: balance; }
+  .wordmark { display: inline-flex; align-items: center; min-height: 44px; }
+  .text-link { padding-block: 11px; background-position: 0 calc(100% - 7px); }
+  .chapter .text-link { margin-top: 18px; }
+  .piece { transform: translate(calc(var(--sx) * 0.12 * (1 - var(--a, 1))), calc(var(--sy) * 0.3 * (1 - var(--a, 1)))) rotate(calc(var(--sr) * (1 - var(--a, 1)))); }
+  .work, .approach { padding-block: 72px; }
+  .fab { padding: 11px 18px; font-size: 0.9375rem; }
 }
 @media (max-width: 520px) {
   body { font-size: 1rem; }
@@ -339,4 +348,5 @@ main { position: relative; z-index: 1; }
   .site-hero { grid-template-columns: 1fr; }
   .site-img { display: none; }
   .contact-actions { flex-direction: column; }
+  .section-title { font-size: min(1.875rem, 6.6vw); }
 }
