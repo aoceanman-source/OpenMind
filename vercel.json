@@ -1,0 +1,26 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "open-mind-tau.vercel.app"
+        }
+      ],
+      "destination": "https://www.aoceanman.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "open-mind-tau.vercel.app"
+        }
+      ],
+      "destination": "https://www.aoceanman.com/:path*",
+      "permanent": true
+    }
+  ]
+}
